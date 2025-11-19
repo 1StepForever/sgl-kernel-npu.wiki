@@ -1,3 +1,4 @@
+```
 from typing import Optional
 from inspect import signature
 import torch
@@ -382,3 +383,5 @@ if __name__ == "__main__":
                 for i in range(21):
                     result = chunk_local_cumsum(*args, **kwargs)
                 torch.npu.synchronize()
+
+```
